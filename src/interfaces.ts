@@ -13,7 +13,7 @@ export interface ICheckSumChecker {
 	/**
 	 * takes in the prefix of NRIC / FIN
 	 */
-	prefix: NRICPrefixType | FINPrefixType | PrefixType;
+	prefix: PrefixType;
 	/**
 	 * refers to the numbers between the prefix and the checksum character
 	 */
@@ -31,5 +31,5 @@ export type NRICPrefixType = (typeof NRICPrefixes)[number];
 export const FINPrefixes = ["M", "F", "G"] as const;
 export type FINPrefixType = (typeof FINPrefixes)[number];
 
-export type PrefixType = NRICPrefixType & FINPrefixType;
+export type PrefixType = NRICPrefixType | FINPrefixType;
 export type IDType = "NRIC" | "FIN" | "BOTH";

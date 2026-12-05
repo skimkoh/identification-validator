@@ -26,7 +26,7 @@ export function validate({ ...props }: Readonly<IValidatorType>) {
 		.slice(1, 8)
 		.split("")
 		.map(Number); // all the numbers
-	if (digits.some(isNaN)) return false; // return empty string if there are invalid chars
+	if (digits.some(Number.isNaN)) return false; // return empty string if there are invalid chars
 
 	const expectedChecksum = getChecksumChar({
 		prefix: props.inputString[0].toUpperCase() as PrefixType,
@@ -53,7 +53,12 @@ export function getChecksumChar({
 		(acc, digit, idx) => acc + digit * weights[idx],
 		0,
 	);
-	const offset = prefix === "T" || prefix === "G" ? 4 : prefix === "M" ? 3 : 0;
+	let offset = 0;
+	if (prefix === "T" || prefix === "G") {
+		offset = 4;
+	} else if (prefix === "M") {
+		offset = 3;
+	}
 
 	let checksumIndex = (sum + offset) % 11;
 
