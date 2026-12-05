@@ -1,3 +1,13 @@
+## [3.0.7](https://github.com/skimkoh/identification-validator/compare/3.0.6...3.0.7) (2026-12-05)
+
+### Bug Fixes
+
+* clean up code smells ([55836a4](https://github.com/skimkoh/identification-validator/commit/55836a4f2edd7ffdaf713bfeea519218c32bb96e))
+
+### Workflow Changes
+
+* removed extra char ([24ec3e2](https://github.com/skimkoh/identification-validator/commit/24ec3e2dce0899ac44f1cd24862f15c90f0b5386))
+
 ## [3.0.6](https://github.com/skimkoh/identification-validator/compare/3.0.5...3.0.6) (2026-11-22)
 
 ### Bug Fixes
