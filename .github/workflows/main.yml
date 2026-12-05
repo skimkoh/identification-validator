@@ -25,11 +25,8 @@ jobs:
           node-version: 24.x
           package-manager-cache: false
 
-      - name: Update npm
-        run: npm install -g npm@latest && node -v && npm -v
-
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts"
         
       - name: Run tests
         run: npx vitest run
