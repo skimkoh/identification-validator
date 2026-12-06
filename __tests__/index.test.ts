@@ -1,3 +1,4 @@
+import { describe, expect, it } from "vitest";
 import { Validator } from "../src";
 
 describe("Testing invalid IDs, should fail all", () => {
