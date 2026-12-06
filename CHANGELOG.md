@@ -1,3 +1,9 @@
+## [3.0.8](https://github.com/skimkoh/identification-validator/compare/3.0.7...3.0.8) (2026-12-06)
+
+### Bug Fixes
+
+* added tests on all PRs, accept null/undefined and updated readme ([dc08fe0](https://github.com/skimkoh/identification-validator/commit/dc08fe07a1059d987cc51fc3a010aa991afe69f7))
+
 ## [3.0.7](https://github.com/skimkoh/identification-validator/compare/3.0.6...3.0.7) (2026-12-05)
 
 ### Bug Fixes
